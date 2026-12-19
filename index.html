@@ -1,0 +1,724 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Haseeb Arshad · Lead Full Stack &amp; AI Engineer</title>
+<meta name="description" content="Haseeb Arshad, Lead Full Stack & AI Engineer. 10 years building backends, web and mobile apps, and the AI features on top of them: AI agents and RAG, Node.js, Python and React. Leads a team of 6 on products used by 100K+ people.">
+<meta name="author" content="Haseeb Arshad">
+<meta property="og:title" content="Haseeb Arshad · Lead Full Stack & AI Engineer">
+<meta property="og:description" content="10 years building backends, web and mobile apps, and the AI features on top of them. AI agents and RAG, Node.js, Python, React, and a 1,000+ node workflow builder.">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#F8F9F7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#04140D" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="assets/haseeb-sm.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@400;500;600&family=Schibsted+Grotesk:ital,wght@0,400..900;1,400..900&display=swap">
+<link rel="preload" as="image" href="assets/haseeb-sm.jpg">
+<link rel="stylesheet" href="style.css?v=16">
+<script>
+  /* theme before first paint: saved choice, else the OS preference */
+  (function(){
+    var d=document.documentElement, t=null;
+    try{ t=localStorage.getItem('theme'); }catch(e){}
+    if(t!=='light' && t!=='dark') t = window.matchMedia && matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+    d.setAttribute('data-theme', t);
+    d.classList.add('js');
+    if(window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches) d.classList.add('rm');
+  })();
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Person","name":"Haseeb Arshad","jobTitle":"Lead Full Stack & AI Engineer","email":"mailto:arshadhaseeb473@gmail.com","address":{"@type":"PostalAddress","addressCountry":"PK"},"sameAs":["https://www.linkedin.com/in/haseeb-arshad-2b95b3457/","https://github.com/haseebarshad804"],"alumniOf":"Bahauddin Zakariya University","knowsAbout":["AI Agents","RAG","Evals","MCP","Node.js","NestJS","Python","FastAPI",".NET","React","Next.js","React Flow","React Native","PostgreSQL","AWS","Azure","Cloudflare Workers"]}
+</script>
+</head>
+<body>
+
+<!-- icon sprite -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="i-cal" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="17" rx="3"/><path d="M16 2v4M8 2v4M3 10h18"/></g></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="m22 7-10 6L2 7"/></g></symbol>
+    <symbol id="i-wa" viewBox="0 0 24 24"><path fill="currentColor" d="M12.04 2a9.9 9.9 0 0 0-8.5 14.96L2 22l5.2-1.5A9.9 9.9 0 1 0 12.04 2Zm0 1.85a8.05 8.05 0 1 1-4.1 14.96l-.3-.17-3.07.88.9-3-.19-.31A8.05 8.05 0 0 1 12.04 3.85Zm4.6 10.2c-.25-.13-1.47-.73-1.7-.81-.22-.08-.39-.13-.55.13-.16.25-.63.8-.77.97-.14.16-.28.18-.53.06-.25-.13-1.05-.39-2-1.23-.74-.66-1.24-1.47-1.38-1.72-.14-.25-.02-.39.11-.51.11-.11.25-.29.37-.44.12-.15.16-.25.25-.42.08-.16.04-.31-.02-.44-.06-.13-.55-1.34-.76-1.83-.2-.47-.4-.41-.55-.42h-.47c-.16 0-.42.06-.64.31-.22.25-.84.82-.84 2s.86 2.32.98 2.48c.12.16 1.69 2.58 4.1 3.62.57.25 1.02.39 1.37.5.58.19 1.1.16 1.52.1.46-.07 1.42-.58 1.62-1.14.2-.56.2-1.04.14-1.14-.06-.1-.22-.16-.47-.29Z"/></symbol>
+    <symbol id="i-in" viewBox="0 0 24 24"><path fill="currentColor" d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5ZM3 9h4v12H3V9Zm7 0h3.8v1.7h.05c.53-.95 1.83-1.95 3.75-1.95 4 0 4.4 2.5 4.4 5.8V21h-4v-5.6c0-1.35-.03-3.1-1.9-3.1s-2.2 1.47-2.2 3V21h-4V9Z"/></symbol>
+    <symbol id="i-gh" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.45-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.9 1.53 2.34 1.09 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.56-1.11-4.56-4.95 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.64 0 0 .84-.27 2.75 1.02a9.5 9.5 0 0 1 5 0c1.91-1.29 2.75-1.02 2.75-1.02.55 1.37.2 2.39.1 2.64.64.7 1.03 1.59 1.03 2.68 0 3.85-2.34 4.7-4.57 4.94.36.31.68.92.68 1.85v2.74c0 .27.18.58.69.48A10 10 0 0 0 12 2Z"/></symbol>
+    <symbol id="i-arr" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M13 6l6 6-6 6"/></symbol>
+    <symbol id="i-ext" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M7 17 17 7M8 7h9v9"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4.2"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></g></symbol>
+    <symbol id="i-moon" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M20.5 14.2A8.5 8.5 0 1 1 9.8 3.5a7 7 0 0 0 10.7 10.7Z"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s-7-5.2-7-10a7 7 0 1 1 14 0c0 4.8-7 10-7 10Z"/><circle cx="12" cy="11" r="2.5"/></g></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></g></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M6 6l12 12M18 6 6 18"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="m5 12.5 4.5 4.5L19 7.5"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M12 5v14M5 12h14"/></symbol>
+    <symbol id="i-ai" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v3M12 18v3M3 12h3M18 12h3"/><rect x="6" y="6" width="12" height="12" rx="3"/><path d="M10 10h4v4h-4z"/></g></symbol>
+    <symbol id="i-srv" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><rect x="3" y="4" width="18" height="7" rx="2"/><rect x="3" y="13" width="18" height="7" rx="2"/><path d="M7 7.5h.01M7 16.5h.01M11 7.5h6M11 16.5h6"/></g></symbol>
+    <symbol id="i-ui" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="M3 9h18M9 9v11"/></g></symbol>
+    <symbol id="i-mob" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><rect x="6.5" y="2.5" width="11" height="19" rx="3"/><path d="M11 18.5h2"/></g></symbol>
+    <symbol id="i-db" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.9"><ellipse cx="12" cy="5.5" rx="8" ry="3"/><path d="M4 5.5v13c0 1.7 3.6 3 8 3s8-1.3 8-3v-13M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3"/></g></symbol>
+    <symbol id="i-cloud" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round" d="M7 19h10.5a4.5 4.5 0 0 0 .6-8.96A6.5 6.5 0 0 0 5.6 11.4 3.8 3.8 0 0 0 7 19Z"/></symbol>
+    <symbol id="i-test" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3h6M10 3v6L4.5 18.5A1.7 1.7 0 0 0 6 21h12a1.7 1.7 0 0 0 1.5-2.5L14 9V3"/><path d="M7 15h10"/></g></symbol>
+  </defs>
+</svg>
+
+<a class="skip" href="#main">Skip to content</a>
+
+<!-- loader (only shown when JS runs) -->
+<div class="loader" id="loader" aria-hidden="true">
+  <div class="loader-in">
+    <div class="loader-mark"><span class="lm-h">H</span><span class="lm-a">A</span></div>
+    <div class="loader-bar"><i id="loaderBar"></i></div>
+    <div class="loader-meta mono"><span>Haseeb Arshad · Portfolio</span><span><b id="loaderNum">0</b>%</span></div>
+  </div>
+  <div class="loader-curtain"></div>
+</div>
+
+<div id="prog" aria-hidden="true"></div>
+<div class="cursor" aria-hidden="true"><i class="cursor-dot"></i><i class="cursor-ring"><span>View</span></i></div>
+
+<header class="nav" id="nav">
+  <div class="nav-in">
+    <a class="brand" href="#top" aria-label="Haseeb Arshad, back to top">
+      <span class="brand-mk">HA</span>
+      <span class="brand-tx">Haseeb Arshad</span>
+    </a>
+    <nav class="nav-links" aria-label="Primary">
+      <span class="nav-ind" aria-hidden="true"></span>
+      <a href="#work">Work</a>
+      <a href="#impact">Impact</a>
+      <a href="#about">About</a>
+      <a href="#experience">Experience</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="nav-act">
+      <button class="theme-tg" id="themeTg" type="button" aria-label="Switch to dark theme">
+        <svg class="ic-sun"><use href="#i-sun"/></svg><svg class="ic-moon"><use href="#i-moon"/></svg>
+      </button>
+      <a class="btn btn-p btn-sm mag hide-sm" href="https://calendly.com/arshadhaseeb473/30min" target="_blank" rel="noopener"><span>Book a call</span></a>
+      <button class="burger" id="burger" type="button" aria-expanded="false" aria-controls="mnav" aria-label="Open menu"><i></i><i></i></button>
+    </div>
+  </div>
+</header>
+
+<div class="mnav" id="mnav" hidden>
+  <nav aria-label="Mobile">
+    <a href="#work"><span class="mono">01</span>Work</a>
+    <a href="#impact"><span class="mono">02</span>Impact</a>
+    <a href="#about"><span class="mono">03</span>About</a>
+    <a href="#experience"><span class="mono">04</span>Experience</a>
+    <a href="#skills"><span class="mono">05</span>Skills</a>
+    <a href="#contact"><span class="mono">06</span>Contact</a>
+  </nav>
+  <div class="mnav-foot">
+    <a class="btn btn-p" href="https://calendly.com/arshadhaseeb473/30min" target="_blank" rel="noopener"><svg><use href="#i-cal"/></svg>Book a call</a>
+    <a class="btn btn-o" href="https://wa.me/923126085136" target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg>WhatsApp</a>
+  </div>
+</div>
+
+<main id="main">
+
+  <!-- ================= HERO ================= -->
+  <section class="hero" id="top" aria-labelledby="hero-h">
+    <div class="hero-bg" aria-hidden="true">
+      <div class="hero-grid"></div>
+      <div class="hero-spot"></div>
+      <div class="orb orb-1" data-speed="0.25"></div>
+      <div class="orb orb-2" data-speed="-0.2"></div>
+      <div class="orb orb-3" data-speed="0.4"></div>
+    </div>
+
+    <div class="wrap hero-in">
+      <div class="hero-copy">
+        <div class="id-row h-in">
+          <div class="avatar">
+            <span class="avatar-ring" aria-hidden="true"></span>
+            <img src="assets/haseeb-sm.jpg" alt="Portrait of Haseeb Arshad" width="280" height="280">
+            <span class="avatar-dot" aria-hidden="true"></span>
+          </div>
+          <div class="id-tx">
+            <strong>Haseeb Arshad</strong>
+            <span>Lead Full Stack &amp; AI Engineer</span>
+            <span class="id-loc"><svg><use href="#i-pin"/></svg>Pakistan · Remote, any time zone</span>
+          </div>
+          <span class="status h-in"><span class="pulse" aria-hidden="true"></span>Can start right away</span>
+        </div>
+
+        <h1 id="hero-h" class="hero-h" data-split="hero">
+          <span class="ln">Building Intelligent Products.</span>
+          <span class="ln ln-2">Engineering What’s Next.</span>
+        </h1>
+
+        <p class="hero-sub h-in">Lead Full Stack &amp; AI Engineer specializing in scalable backends, intelligent AI systems, and high-performance web and mobile applications.</p>
+
+        <div class="hero-cta h-in">
+          <a class="btn btn-p btn-lg mag" href="https://calendly.com/arshadhaseeb473/30min" target="_blank" rel="noopener"><svg><use href="#i-cal"/></svg><span>Book a call</span></a>
+          <a class="btn btn-o btn-lg mag" href="https://wa.me/923126085136" target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg><span>WhatsApp</span></a>
+          <a class="btn btn-t btn-lg" href="#work"><span>See the work</span><svg><use href="#i-arr"/></svg></a>
+        </div>
+
+        <ul class="hero-meta mono h-in" aria-label="Highlights">
+          <li><b>AI agents</b>&amp; RAG</li>
+          <li><b>Node.js</b>· Python · React</li>
+          <li><b>1,000+</b>node workflow builder</li>
+        </ul>
+      </div>
+
+      <!-- AI architecture -->
+      <div class="hero-vis h-vis">
+        <div class="arch" id="arch">
+          <div class="arch-head">
+            <span class="dots" aria-hidden="true"><i></i><i></i><i></i></span>
+            <span class="mono">agent-runtime · request trace</span>
+            <span class="arch-live mono"><span class="pulse" aria-hidden="true"></span>live</span>
+          </div>
+          <div class="arch-stage">
+            <svg class="arch-svg" viewBox="0 0 500 540" preserveAspectRatio="none" aria-hidden="true">
+              <defs>
+                <linearGradient id="edgeG" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="var(--green)" stop-opacity=".9"/><stop offset="1" stop-color="var(--green)" stop-opacity=".35"/></linearGradient>
+                <radialGradient id="pulseG"><stop offset="0" stop-color="#fff"/><stop offset=".35" stop-color="var(--green)"/><stop offset="1" stop-color="var(--green)" stop-opacity="0"/></radialGradient>
+              </defs>
+              <path class="edge-faint" d="M250 160 C 330 200, 390 250, 385 300"/>
+              <path class="edge-faint" d="M115 290 C 150 400, 280 470, 360 480"/>
+              <path class="edge" d="M330 62 C 320 110, 280 120, 250 160"/>
+              <path class="edge" d="M250 160 C 200 210, 120 220, 115 290"/>
+              <path class="edge" d="M115 290 C 170 300, 330 270, 385 300"/>
+              <path class="edge" d="M385 300 C 380 360, 210 360, 150 410"/>
+              <path class="edge" d="M150 410 C 200 470, 300 460, 360 480"/>
+              <circle class="pulse-dot" r="8" fill="url(#pulseG)" cx="330" cy="62"/>
+            </svg>
+            <button class="node" type="button" style="--x:66%;--y:11.5%" data-i="0" data-t="User request" data-d="A user asks a question in the product UI. The request is authenticated and traced end to end."><span class="node-ic">01</span>User Request</button>
+            <button class="node node-hub" type="button" style="--x:50%;--y:29.6%" data-i="1" data-t="AI agent" data-d="A stateful agent plans the steps, routes to the right model and validates every output against a schema."><span class="node-ic">02</span>AI Agent</button>
+            <button class="node" type="button" style="--x:23%;--y:53.7%" data-i="2" data-t="RAG search" data-d="Retrieval grounds the answer in the company's own documents, so responses carry citations instead of guesses."><span class="node-ic">03</span>RAG Search</button>
+            <button class="node" type="button" style="--x:77%;--y:55.6%" data-i="3" data-t="Tool calling" data-d="The agent calls typed tools to act: look up records, update a case, trigger a workflow, with human approval where it matters."><span class="node-ic">04</span>Tool Calling</button>
+            <button class="node" type="button" style="--x:30%;--y:75.9%" data-i="4" data-t="APIs" data-d="Tools hit versioned REST and GraphQL services in Node.js, NestJS, FastAPI or .NET, with retries and idempotency keys."><span class="node-ic">05</span>APIs</button>
+            <button class="node" type="button" style="--x:72%;--y:88.9%" data-i="5" data-t="PostgreSQL" data-d="State lands in PostgreSQL with Redis in front, indexed and tuned so the whole round trip stays fast."><span class="node-ic">06</span>PostgreSQL</button>
+          </div>
+          <div class="arch-cap" aria-live="polite">
+            <span class="mono arch-step" id="archStep">01 / 06</span>
+            <p><b id="archT">User request</b><span id="archD">A user asks a question in the product UI. The request is authenticated and traced end to end.</span></p>
+          </div>
+        </div>
+        <span class="ftag" style="--fx:-6%;--fy:6%;--d:0s" data-depth="18">LangGraph</span>
+        <span class="ftag" style="--fx:84%;--fy:-3%;--d:-2s" data-depth="-14">Next.js</span>
+        <span class="ftag" style="--fx:-9%;--fy:46%;--d:-4s" data-depth="22">MCP</span>
+        <span class="ftag" style="--fx:92%;--fy:40%;--d:-1s" data-depth="-20">NestJS</span>
+        <span class="ftag" style="--fx:-4%;--fy:84%;--d:-3s" data-depth="12">FastAPI</span>
+        <span class="ftag" style="--fx:86%;--fy:96%;--d:-5s" data-depth="-16">AWS</span>
+      </div>
+    </div>
+
+    <div class="scroll-cue mono" aria-hidden="true"><span>Scroll</span><i></i></div>
+  </section>
+
+  <!-- products marquee -->
+  <div class="strip" aria-label="Projects and companies">
+    <div class="track" id="track">
+      <span>Workflow Builder</span><i>✦</i><span>Powerhouse</span><i>✦</i><span>Payments Backend</span><i>✦</i><span>POS Integrations</span><i>✦</i><span>Checkout Funnels</span><i>✦</i><span>SkillMatch AI</span><i>✦</i><span>The Health Care</span><i>✦</i><span>Globant</span><i>✦</i><span>Meridian IT Solutions</span><i>✦</i><span>10 Pearls</span><i>✦</i><span>Systems Limited</span><i>✦</i>
+    </div>
+  </div>
+
+  <!-- ================= WORK ================= -->
+  <section class="sec work-sec" id="work" aria-labelledby="work-h">
+    <div class="wrap work-head">
+      <div>
+        <span class="eyebrow mono rv">01 · Selected work</span>
+        <h2 id="work-h" data-split>Things I’ve built</h2>
+      </div>
+      <div class="work-side rv">
+        <p>Seven projects, each with the number that mattered.<br>Drag, swipe or use the arrows.</p>
+        <div class="rail-btns">
+          <button class="cbtn" type="button" id="railPrev" aria-label="Previous project"><svg class="flip"><use href="#i-arr"/></svg></button>
+          <button class="cbtn" type="button" id="railPlay" aria-label="Pause the project carousel" aria-pressed="false"><svg class="i-pause" viewBox="0 0 24 24"><path fill="currentColor" d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z"/></svg><svg class="i-play" viewBox="0 0 24 24"><path fill="currentColor" d="M8 5.5v13l11-6.5z"/></svg></button>
+          <button class="cbtn" type="button" id="railNext" aria-label="Next project"><svg><use href="#i-arr"/></svg></button>
+        </div>
+      </div>
+    </div>
+
+    <div class="railwrap rv" id="railwrap" role="region" aria-roledescription="carousel" aria-label="Projects">
+      <div class="rail" id="rail">
+        <article class="pcard" data-id="workflow" style="--a:#0B3D2C;--b:#04140D;--glow:#00A86B">
+          <div class="pc-cover"><img src="assets/work/bg-workflow.jpg" alt="A whiteboard covered in product flow sketches" width="1200" height="750" loading="lazy" decoding="async" draggable="false"><span class="pc-tag">Frontend · React Flow</span></div>
+          <div class="pc-in">
+            <div class="pc-num">1,000+<small>nodes on screen, still smooth</small></div>
+            <h3>Workflow Builder</h3>
+            <p>The old editor froze on large graphs. I rebuilt it in <b>React Flow</b> with custom node types, a graph explorer in <b>Cytoscape and D3</b>, and <b>virtualized rendering</b>.</p>
+            <div class="pc-stack"><span>React Flow</span><span>D3</span><span>Cytoscape</span><span>Virtualized</span></div>
+            <div class="pc-foot"><p class="pc-nda">Client work under NDA. Walkthrough on a call.</p><button class="pc-case" type="button" data-open="workflow">Case study<svg><use href="#i-arr"/></svg></button></div>
+          </div>
+        </article>
+
+        <article class="pcard" data-id="powerhouse" style="--a:#0B3550;--b:#061B2B;--glow:#38BDF8">
+          <div class="pc-cover"><img src="assets/work/bg-powerhouse.jpg" alt="Library shelves with marble busts" width="1200" height="750" loading="lazy" decoding="async" draggable="false"><span class="pc-tag">AI · Legal</span></div>
+          <div class="pc-in">
+            <div class="pc-num">2h → 15m<small>review time, with LLM costs down 35–40%</small></div>
+            <h3>Powerhouse</h3>
+            <p>AI legal workflow platform. I built the AI layer: <b>RAG, stateful agents, tool calling, evals and model routing</b>, and led 2 developers on it.</p>
+            <div class="pc-stack"><span>LLMs</span><span>RAG</span><span>AI Agents</span><span>Evals</span></div>
+            <div class="pc-foot"><p class="pc-nda">Product no longer public. Walkthrough on a call.</p><button class="pc-case" type="button" data-open="powerhouse">Case study<svg><use href="#i-arr"/></svg></button></div>
+          </div>
+        </article>
+
+        <article class="pcard" data-id="payments" style="--a:#0C3A2E;--b:#04140D;--glow:#34D399">
+          <div class="pc-cover"><img src="assets/work/bg-payments.jpg" alt="A card being tapped on a payment terminal" width="1200" height="750" loading="lazy" decoding="async" draggable="false"><span class="pc-tag">Fintech · Payments</span></div>
+          <div class="pc-in">
+            <div class="pc-num">$500M+<small>processed for 450+ companies</small></div>
+            <h3>Payments Backend</h3>
+            <p>Payroll, salary advance and payments platform. I worked on the payments backend: a <b>double-entry ledger, idempotent payment APIs</b> and reconciliation.</p>
+            <div class="pc-stack"><span>Node.js</span><span>PostgreSQL</span><span>Redis</span></div>
+            <div class="pc-foot"><a class="pc-link" href="https://abhi.com.pk/" target="_blank" rel="noopener">Visit abhi.com.pk<svg><use href="#i-ext"/></svg></a><button class="pc-case" type="button" data-open="payments">Case study<svg><use href="#i-arr"/></svg></button></div>
+          </div>
+        </article>
+
+        <article class="pcard" data-id="pos" style="--a:#4A2410;--b:#1F0D05;--glow:#FDBA74">
+          <div class="pc-cover"><img src="assets/work/bg-pos.jpg" alt="A restaurant kitchen under pendant lamps" width="1200" height="750" loading="lazy" decoding="async" draggable="false"><span class="pc-tag">Integrations · Restaurants</span></div>
+          <div class="pc-in">
+            <div class="pc-num">4 POS<small>systems, one restaurant product</small></div>
+            <h3>POS Integrations</h3>
+            <p>Integrations with <b>Foodics, Oracle Micros/Simphony, Revel and Posist</b>: orders into the POS, menu and price sync, sales and loyalty data.</p>
+            <div class="pc-stack"><span>Node.js</span><span>REST</span><span>SOAP</span><span>VPN</span></div>
+            <div class="pc-foot"><p class="pc-nda">Client work under NDA. Walkthrough on a call.</p><button class="pc-case" type="button" data-open="pos">Case study<svg><use href="#i-arr"/></svg></button></div>
+          </div>
+        </article>
+
+        <article class="pcard" data-id="checkout" style="--a:#43122F;--b:#1F0816;--glow:#FFD6E0">
+          <div class="pc-cover"><img src="assets/work/bg-checkout.jpg" alt="Parcels stacked in a warehouse" width="1200" height="750" loading="lazy" decoding="async" draggable="false"><span class="pc-tag">E-commerce · Tracking</span></div>
+          <div class="pc-in">
+            <div class="pc-num">10+<small>US e-commerce brands</small></div>
+            <h3>Checkout Funnels</h3>
+            <p><b>CheckoutChamp</b> checkouts, upsells and landing pages, with purchase tracking moved server-side through <b>Meta Conversions API and Google Tag Manager</b>.</p>
+            <div class="pc-stack"><span>CheckoutChamp</span><span>Meta CAPI</span><span>GTM</span></div>
+            <div class="pc-foot"><p class="pc-nda">Client work under NDA. Walkthrough on a call.</p><button class="pc-case" type="button" data-open="checkout">Case study<svg><use href="#i-arr"/></svg></button></div>
+          </div>
+        </article>
+
+        <article class="pcard" data-id="skillmatch" style="--a:#3B1F4A;--b:#1C0F26;--glow:#FFB1C6">
+          <div class="pc-cover"><img src="assets/work/bg-skillmatch.jpg" alt="Two people talking across an office table" width="1200" height="750" loading="lazy" decoding="async" draggable="false"><span class="pc-tag">AI · Hiring</span></div>
+          <div class="pc-in">
+            <div class="pc-num">Lead<small>team lead and senior full stack</small></div>
+            <h3>SkillMatch AI</h3>
+            <p>AI hiring platform that <b>screens resumes and matches candidates</b> to roles for HR and talent teams.</p>
+            <div class="pc-stack"><span>AI screening</span><span>Matching</span><span>Full stack</span></div>
+            <div class="pc-foot"><a class="pc-link" href="https://www.skillmatchai.in/" target="_blank" rel="noopener">Visit skillmatchai.in<svg><use href="#i-ext"/></svg></a><button class="pc-case" type="button" data-open="skillmatch">Case study<svg><use href="#i-arr"/></svg></button></div>
+          </div>
+        </article>
+
+        <article class="pcard" data-id="healthcare" style="--a:#123247;--b:#071824;--glow:#7DD3FC">
+          <div class="pc-cover"><img src="assets/work/bg-healthcare.jpg" alt="A doctor showing a patient something on a tablet" width="1200" height="750" loading="lazy" decoding="async" draggable="false"><span class="pc-tag">AI · Healthcare</span></div>
+          <div class="pc-in">
+            <div class="pc-num">Live<small>on Google Play</small></div>
+            <h3>The Health Care</h3>
+            <p>Clinic management: <b>appointments, patient summaries and visit reports</b>. Built with a team; I worked mostly on appointments and the backend.</p>
+            <div class="pc-stack"><span>Appointments</span><span>Backend</span><span>Summaries</span></div>
+            <div class="pc-foot"><a class="pc-link" href="https://play.google.com/store/apps/details?id=io.xtnd.careflow" target="_blank" rel="noopener">View on Google Play<svg><use href="#i-ext"/></svg></a><button class="pc-case" type="button" data-open="healthcare">Case study<svg><use href="#i-arr"/></svg></button></div>
+          </div>
+        </article>
+      </div>
+    </div>
+    <div class="wrap"><span class="rail-bar" aria-hidden="true"><i id="railBar"></i></span></div>
+
+    <!-- concept mockups used inside the case study dialogs (NDA work) -->
+    <div class="mock-store" hidden>
+      <div data-for="workflow" class="mock mk-flow" aria-hidden="true">
+              <div class="mk-bar"><span class="dots"><i></i><i></i><i></i></span><b>pipeline.flow</b><span class="mk-pill">1,024 nodes</span><span class="mk-pill ok">virtualized</span><span class="wg-tag">concept</span></div>
+              <div class="mk-body">
+                <ul class="mk-pal"><li><i class="t1"></i>Trigger</li><li><i class="t2"></i>HTTP</li><li><i class="t3"></i>Transform</li><li><i class="t4"></i>Condition</li><li><i class="t5"></i>LLM</li><li><i class="t6"></i>Database</li></ul>
+                <div class="mk-canvas">
+                  <svg viewBox="0 0 600 340" preserveAspectRatio="none">
+                    <path class="fe" d="M72 68 C150 68,150 68,228 68"/>
+                    <path class="fe" d="M228 68 C306 68,306 37,384 37"/>
+                    <path class="fe" d="M228 68 C306 68,306 150,384 150"/>
+                    <path class="fe" d="M384 150 C456 150,456 231,528 231"/>
+                    <path class="fe" d="M72 201 C150 201,150 258,228 258"/>
+                    <path class="fe" d="M228 258 C306 258,306 150,384 150"/>
+                    <path class="fe dim" d="M384 37 C456 37,456 109,528 109"/>
+                  </svg>
+                  <span class="wn n-t1" style="--x:12%;--y:20%"><i></i>Webhook</span>
+                  <span class="wn n-t3" style="--x:38%;--y:20%"><i></i>Map fields</span>
+                  <span class="wn n-t4" style="--x:64%;--y:44%"><i></i>If amount &gt; 0</span>
+                  <span class="wn n-t5" style="--x:64%;--y:11%"><i></i>Classify (LLM)</span>
+                  <span class="wn n-t6" style="--x:88%;--y:68%"><i></i>Write row</span>
+                  <span class="wn n-t2" style="--x:12%;--y:59%"><i></i>Schedule</span>
+                  <span class="wn n-t2" style="--x:38%;--y:76%"><i></i>Fetch API</span>
+                  <span class="wn n-t1 sel" style="--x:88%;--y:32%"><i></i>Notify</span>
+                  <div class="mk-mini"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><b></b></div>
+                </div>
+              </div>
+            </div>
+      <div data-for="pos" class="mock mk-pos" aria-hidden="true">
+              <div class="mk-bar"><span class="dots"><i></i><i></i><i></i></span><b>Restaurant ops</b><span class="wg-tag">concept</span></div>
+              <div class="pos-body">
+                <div class="pos-tiles">
+                  <div><b>Foodics</b><span><i></i>Orders in</span></div>
+                  <div><b>Micros / Simphony</b><span><i></i>Menu sync</span></div>
+                  <div><b>Revel</b><span><i></i>Prices sync</span></div>
+                  <div><b>Posist</b><span><i></i>Loyalty</span></div>
+                </div>
+                <div class="pos-row">
+                  <div class="pos-chart"><span class="mono">Sales</span><div class="bars7"><i style="--h:42%"></i><i style="--h:58%"></i><i style="--h:50%"></i><i style="--h:74%"></i><i style="--h:66%"></i><i style="--h:88%"></i><i style="--h:80%"></i></div></div>
+                  <ul class="pos-feed"><li><b>Order</b><span>→ POS</span><em>✓</em></li><li><b>Menu</b><span>→ synced</span><em>✓</em></li><li><b>Sales</b><span>← POS</span><em>✓</em></li></ul>
+                </div>
+              </div>
+            </div>
+      <div data-for="checkout" class="mock mk-co" aria-hidden="true">
+              <div class="mk-bar"><span class="dots"><i></i><i></i><i></i></span><b>checkout</b><span class="wg-tag">concept</span></div>
+              <div class="co-body">
+                <div class="co-form">
+                  <ol class="steps-mini"><li class="done">Info</li><li class="done">Shipping</li><li class="cur">Payment</li></ol>
+                  <span class="inp"></span><span class="inp"></span><span class="inp half"></span>
+                  <span class="co-btn">Complete order</span>
+                </div>
+                <div class="co-sum">
+                  <div class="co-item"><i></i><span><b></b><b class="s"></b></span></div>
+                  <div class="co-item"><i></i><span><b></b><b class="s"></b></span></div>
+                  <div class="co-up"><span>+ One-click upsell</span><em>Add</em></div>
+                  <div class="co-tot"><b></b><b class="s"></b></div>
+                </div>
+              </div>
+            </div>
+    </div>
+  </section>
+
+  <!-- ================= IMPACT (dark) ================= -->
+  <section class="sec dark" id="impact" aria-labelledby="impact-h">
+    <div class="dark-bg" aria-hidden="true"><div class="orb orb-d1" data-speed="0.3"></div><div class="orb orb-d2" data-speed="-0.25"></div></div>
+    <div class="wrap">
+      <div class="head">
+        <span class="eyebrow mono rv">02 · Impact</span>
+        <h2 id="impact-h" data-split>Numbers I moved, <em>not just shipped.</em></h2>
+      </div>
+
+      <div class="stats">
+        <div class="stat rv"><div class="n"><span data-count="10">10</span></div><p>Years shipping software</p><span class="src mono">Backends, web, mobile &amp; AI</span></div>
+        <div class="stat rv"><div class="n"><span data-count="50">50</span><span class="suf">+</span></div><p>APIs and services built</p><span class="src mono">Node.js, NestJS, Python, .NET</span></div>
+        <div class="stat rv"><div class="n"><span data-count="100">100</span><span class="suf">K+</span></div><p>Active users today</p><span class="src mono">On the products I lead</span></div>
+        <div class="stat rv"><div class="n"><span data-count="6">6</span></div><p>Engineers led</p><span class="src mono">While staying hands-on</span></div>
+      </div>
+
+      <div class="impact-grid">
+        <div class="perf rv">
+          <div class="perf-h">
+            <h3>Before → after</h3>
+            <p>What changed, and how.</p>
+          </div>
+          <ul class="bars-list">
+            <li class="pbar">
+              <div class="pbar-top"><span>API response time</span><b class="mono">900 → 450 ms</b><em>2× faster</em></div>
+              <div class="track2"><i class="b4" style="--w:100%"></i><i class="af" style="--w:50%"></i></div>
+              <small class="how">Query tuning, indexing, Redis caching</small>
+            </li>
+            <li class="pbar">
+              <div class="pbar-top"><span>Deployment time</span><b class="mono">45 → 8 min</b><em>82% faster</em></div>
+              <div class="track2"><i class="b4" style="--w:100%"></i><i class="af" style="--w:17.8%"></i></div>
+              <small class="how">GitHub Actions</small>
+            </li>
+            <li class="pbar">
+              <div class="pbar-top"><span>Test coverage</span><b class="mono">40 → 85%</b><em>+45 pts</em></div>
+              <div class="track2"><i class="b4" style="--w:40%"></i><i class="af" style="--w:85%"></i></div>
+              <small class="how">Across core services</small>
+            </li>
+            <li class="pbar">
+              <div class="pbar-top"><span>Lighthouse score</span><b class="mono">70 → 95+</b><em>+25</em></div>
+              <div class="track2"><i class="b4" style="--w:70%"></i><i class="af" style="--w:95%"></i></div>
+              <small class="how">Code splitting, lazy loading</small>
+            </li>
+            <li class="pbar">
+              <div class="pbar-top"><span>Developer onboarding</span><b class="mono">3 weeks → 5 days</b><em>4× faster</em></div>
+              <div class="track2"><i class="b4" style="--w:100%"></i><i class="af" style="--w:23.8%"></i></div>
+              <small class="how">Docs, tooling, team standards</small>
+            </li>
+          </ul>
+          <div class="legend mono"><span><i class="lg-b"></i>Before</span><span><i class="lg-a"></i>After</span></div>
+        </div>
+
+        <div class="scale rv">
+          <h3>Results across the work</h3>
+          <ul>
+            <li><b>$<span data-count="500">500</span>M+</b><span>Processed for 450+ companies</span><small>Payments Backend</small></li>
+            <li><b>2h → 15m</b><span>Legal review time</span><small>Powerhouse</small></li>
+            <li><b><span data-count="35">35</span>–40%</b><span>Lower LLM costs</span><small>Powerhouse · model routing</small></li>
+            <li><b><span data-count="1000">1,000</span>+</b><span>Nodes on screen, still smooth</span><small>Workflow Builder</small></li>
+            <li><b><span data-count="10">10</span>K+</b><span>Requests per second at the edge</span><small>Cloudflare Workers · Globant</small></li>
+            <li><b><span data-count="10">10</span>+</b><span>US e-commerce brands</span><small>Checkout Funnels</small></li>
+            <li><b><span data-count="4">4</span></b><span>POS systems in one product</span><small>POS Integrations</small></li>
+            <li><b><span data-count="3">3</span></b><span>Developers mentored to senior</span><small>Globant</small></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= ABOUT ================= -->
+  <section class="sec" id="about" aria-labelledby="about-h">
+    <div class="wrap">
+      <div class="about">
+        <div class="about-media">
+          <figure class="portrait reveal-img">
+            <img class="par-img" src="assets/haseeb.jpg" alt="Haseeb Arshad, Lead Full Stack and AI Engineer" width="880" height="1100" loading="lazy" decoding="async">
+          </figure>
+          <div class="portrait-badge"><span class="pulse" aria-hidden="true"></span><span><b>Can start right away</b><small>Remote · any time zone</small></span></div>
+        </div>
+        <div class="about-copy">
+          <span class="eyebrow mono rv">03 · About</span>
+          <h2 id="about-h" data-split>I own the hard parts <em>of a product.</em></h2>
+          <p class="lead rv">10 years building backends, web and mobile apps, and the AI features on top of them. I lead a team of 6 on products used by 100K+ people.</p>
+          <p class="rv">I’m a Lead Full Stack Engineer at Botmer International, where I run a team of 6 and work with external partners. Most of my week goes into backend services, AI features and keeping production fast and stable.</p>
+          <p class="rv">Before that I spent three years at AHOY Tech working directly with founders, shipping React Native apps, payment and lending flows, and e-commerce work for US brands.</p>
+          <p class="rv">I like explaining complex systems simply. Most of my client work is under NDA, so I’m happy to walk through code on a screen share.</p>
+          <dl class="facts rv">
+            <div><dt>Experience</dt><dd>10 years</dd></div>
+            <div><dt>Base</dt><dd>Pakistan</dd></div>
+            <div><dt>Work mode</dt><dd>Remote, any time zone</dd></div>
+            <div><dt>Availability</dt><dd>Can start right away</dd></div>
+            <div><dt>Team</dt><dd>Leading 6 engineers</dd></div>
+            <div><dt>Education</dt><dd>Bachelor of Telecommunications Engineering, Bahauddin Zakariya University · 2012–2016 · CGPA 3.52/4.00</dd></div>
+          </dl>
+        </div>
+      </div>
+
+      <div class="domains">
+        <h3 class="mini-h mono rv">Six domains, each with its own rules</h3>
+        <div class="dom-grid">
+          <article class="dom rv"><span class="dom-n mono">01</span><h4>AI &amp; legal</h4><p>RAG, stateful agents, tool calling, evals and model routing, taking review time from 2 hours to 15 minutes.</p><span class="who mono">Powerhouse</span></article>
+          <article class="dom rv"><span class="dom-n mono">02</span><h4>Fintech &amp; payments</h4><p>A double-entry ledger, idempotent payment APIs and reconciliation, behind $500M+ processed. Stripe with the same focus on idempotency.</p><span class="who mono">Payments Backend · Meridian IT</span></article>
+          <article class="dom rv"><span class="dom-n mono">03</span><h4>Restaurants &amp; POS</h4><p>Orders into the POS, menu and price sync, sales and loyalty data across Foodics, Oracle Micros/Simphony, Revel and Posist.</p><span class="who mono">POS Integrations</span></article>
+          <article class="dom rv"><span class="dom-n mono">04</span><h4>E-commerce</h4><p>Checkouts, upsells and landing pages for US brands, with purchase tracking moved server-side.</p><span class="who mono">Checkout Funnels</span></article>
+          <article class="dom rv"><span class="dom-n mono">05</span><h4>Hiring</h4><p>Resume screening and candidate matching for HR and talent teams.</p><span class="who mono">SkillMatch AI</span></article>
+          <article class="dom rv"><span class="dom-n mono">06</span><h4>Healthcare</h4><p>Appointments, patient summaries and visit reports for clinics, live on Google Play.</p><span class="who mono">The Health Care</span></article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= EXPERIENCE ================= -->
+  <section class="sec tint" id="experience" aria-labelledby="exp-h">
+    <div class="wrap">
+      <div class="head">
+        <span class="eyebrow mono rv">04 · Experience</span>
+        <h2 id="exp-h" data-split>Ten years, <em>four teams.</em></h2>
+      </div>
+      <div class="tl" id="tl">
+        <div class="tl-line" aria-hidden="true"><i id="tlFill"></i></div>
+        <article class="job">
+          <span class="mono-co" aria-hidden="true">Gb</span>
+          <div class="job-card">
+            <div class="job-top"><span class="when mono">Jan 2023 — Present · Remote</span><span class="now mono"><span class="pulse"></span>Current</span></div>
+            <h3>Lead Full Stack Engineer</h3>
+            <span class="co">Globant</span>
+            <ul class="job-ul">
+              <li>Lead a team of 6.</li>
+              <li>Built and maintain 50+ APIs and services in Node.js, NestJS, Python and .NET on AWS and Azure.</li>
+              <li>AI agents with RAG, evals and MCP servers, and a Cloudflare Workers edge layer at 10K+ requests per second.</li>
+              <li>Mentored 3 developers who were later promoted to senior.</li>
+            </ul>
+            <ul class="pills"><li>Node.js</li><li>NestJS</li><li>Python</li><li>.NET</li><li>AWS</li><li>Azure</li><li>AI agents</li><li>RAG</li><li>Evals</li><li>MCP</li><li>Cloudflare Workers</li></ul>
+          </div>
+        </article>
+        <article class="job">
+          <span class="mono-co" aria-hidden="true">Mr</span>
+          <div class="job-card">
+            <div class="job-top"><span class="when mono">Aug 2021 — Jan 2023 · Remote</span></div>
+            <h3>Senior Full Stack &amp; Mobile Engineer</h3>
+            <span class="co">Meridian IT Solutions</span>
+            <ul class="job-ul">
+              <li>Built and shipped React Native and Flutter apps covering offline-first sync, push notifications and maps/GPS, from build to App Store and Play Store release.</li>
+              <li>Developed backend APIs and services with Node.js, NestJS and GraphQL.</li>
+              <li>Integrated Stripe payments and third-party services, with a focus on idempotency and reconciliation.</li>
+              <li>Automated mobile releases with Fastlane, EAS and GitHub Actions.</li>
+            </ul>
+            <ul class="pills"><li>React Native</li><li>Flutter</li><li>Node.js</li><li>NestJS</li><li>GraphQL</li><li>Stripe</li><li>Fastlane</li><li>EAS</li><li>GitHub Actions</li></ul>
+          </div>
+        </article>
+        <article class="job">
+          <span class="mono-co" aria-hidden="true">10P</span>
+          <div class="job-card">
+            <div class="job-top"><span class="when mono">Mar 2018 — Jul 2021 · Hybrid</span></div>
+            <h3>Senior Software Engineer</h3>
+            <span class="co">10 Pearls</span>
+            <ul class="job-ul">
+              <li>React and Node.js web apps on MySQL and SQL Server, plus text processing and search in Python with Elasticsearch.</li>
+            </ul>
+            <ul class="pills"><li>React</li><li>Node.js</li><li>MySQL</li><li>SQL Server</li><li>Python</li><li>Elasticsearch</li></ul>
+          </div>
+        </article>
+        <article class="job">
+          <span class="mono-co" aria-hidden="true">SL</span>
+          <div class="job-card">
+            <div class="job-top"><span class="when mono">Jun 2016 — Mar 2018 · Onsite</span></div>
+            <h3>Software Engineer</h3>
+            <span class="co">Systems Limited</span>
+            <ul class="job-ul">
+              <li>Web features in JavaScript, HTML, CSS and SQL, alongside the final years of my degree.</li>
+            </ul>
+            <ul class="pills"><li>JavaScript</li><li>HTML</li><li>CSS</li><li>SQL</li></ul>
+          </div>
+        </article>
+      </div>
+
+      <div class="edu rv">
+        <span class="mono-co edu-mk" aria-hidden="true">BZU</span>
+        <div><span class="mono">Education</span><b>Bachelor of Telecommunications Engineering</b><small>Bahauddin Zakariya University · 2012 – 2016 · CGPA 3.52 / 4.00</small></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= SKILLS ================= -->
+  <section class="sec" id="skills" aria-labelledby="skills-h">
+    <div class="wrap">
+      <div class="head">
+        <span class="eyebrow mono rv">05 · Stack</span>
+        <h2 id="skills-h" data-split>Tools that have <em>shipped to production.</em></h2>
+        <p class="sub rv">Everything here has run in a product with real users behind it. Pick a group to explore the ecosystem.</p>
+      </div>
+
+      <div class="eco">
+        <div class="eco-map rv" aria-hidden="true">
+          <svg viewBox="0 0 400 400" class="eco-svg">
+            <circle class="eco-orbit" cx="200" cy="200" r="150"/>
+            <circle class="eco-orbit o2" cx="200" cy="200" r="95"/>
+            <g class="eco-lines"></g>
+          </svg>
+          <div class="eco-core"><b>HA</b><span class="mono">full stack · AI</span></div>
+          <div class="eco-nodes"></div>
+        </div>
+
+        <div class="eco-panel">
+          <div class="eco-tabs rv" role="tablist" aria-label="Technology groups">
+            <button role="tab" id="t-ai" aria-controls="p-ai" aria-selected="true" data-k="ai"><svg><use href="#i-ai"/></svg>AI &amp; LLMs</button>
+            <button role="tab" id="t-be" aria-controls="p-be" aria-selected="false" tabindex="-1" data-k="be"><svg><use href="#i-srv"/></svg>Backend</button>
+            <button role="tab" id="t-fe" aria-controls="p-fe" aria-selected="false" tabindex="-1" data-k="fe"><svg><use href="#i-ui"/></svg>Frontend</button>
+            <button role="tab" id="t-mo" aria-controls="p-mo" aria-selected="false" tabindex="-1" data-k="mo"><svg><use href="#i-mob"/></svg>Mobile</button>
+            <button role="tab" id="t-db" aria-controls="p-db" aria-selected="false" tabindex="-1" data-k="db"><svg><use href="#i-db"/></svg>Data</button>
+            <button role="tab" id="t-cl" aria-controls="p-cl" aria-selected="false" tabindex="-1" data-k="cl"><svg><use href="#i-cloud"/></svg>Cloud &amp; DevOps</button>
+          </div>
+
+          <div class="eco-panes">
+            <div role="tabpanel" id="p-ai" aria-labelledby="t-ai" class="pane" data-k="ai">
+              <h3>AI &amp; LLMs</h3><p>Agents, RAG, evals and MCP servers in production, with model routing to keep costs down.</p>
+              <ul class="chips"><li>AI Agents</li><li>RAG</li><li>Tool calling</li><li>Evals</li><li>MCP</li><li>LangChain</li><li>LangGraph</li><li>OpenAI</li><li>Claude</li></ul>
+            </div>
+            <div role="tabpanel" id="p-be" aria-labelledby="t-be" class="pane" data-k="be" hidden>
+              <h3>Backend</h3><p>50+ APIs and services, built to stay fast and safe to retry.</p>
+              <ul class="chips"><li>Node.js</li><li>NestJS</li><li>Python</li><li>FastAPI</li><li>.NET</li><li>REST</li><li>GraphQL</li><li>WebSockets</li><li>Kafka</li></ul>
+            </div>
+            <div role="tabpanel" id="p-fe" aria-labelledby="t-fe" class="pane" data-k="fe" hidden>
+              <h3>Frontend</h3><p>Product interfaces in React and Next.js, up to 1,000+ node graph editors.</p>
+              <ul class="chips"><li>React</li><li>Next.js</li><li>TypeScript</li><li>React Flow</li><li>D3</li><li>Storybook</li><li>Tailwind</li></ul>
+            </div>
+            <div role="tabpanel" id="p-mo" aria-labelledby="t-mo" class="pane" data-k="mo" hidden>
+              <h3>Mobile</h3><p>iOS and Android apps taken from build to store release.</p>
+              <ul class="chips"><li>React Native</li><li>Expo</li><li>Swift modules</li><li>Kotlin modules</li><li>App Store</li><li>Google Play</li></ul>
+            </div>
+            <div role="tabpanel" id="p-db" aria-labelledby="t-db" class="pane" data-k="db" hidden>
+              <h3>Data</h3><p>Schema design, indexing and query tuning, with caching in front where latency matters.</p>
+              <ul class="chips"><li>PostgreSQL</li><li>MongoDB</li><li>Redis</li><li>SQL Server</li><li>Elasticsearch</li></ul>
+            </div>
+            <div role="tabpanel" id="p-cl" aria-labelledby="t-cl" class="pane" data-k="cl" hidden>
+              <h3>Cloud &amp; DevOps</h3><p>Infrastructure and pipelines that took deploys from 45 minutes to 8.</p>
+              <ul class="chips"><li>AWS</li><li>Azure</li><li>GCP</li><li>Cloudflare Workers</li><li>Docker</li><li>Kubernetes</li><li>Terraform</li><li>GitHub Actions</li></ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= PROCESS (horizontal) ================= -->
+  <section class="sec tint process" id="process" aria-labelledby="proc-h">
+    <div class="proc-pin">
+      <div class="wrap proc-head">
+        <span class="eyebrow mono rv">06 · How I work</span>
+        <h2 id="proc-h" data-split>From first call to <em>production support.</em></h2>
+        <p class="sub rv">The same six stages on every product I’ve owned. The last one is the reason the others matter.</p>
+      </div>
+      <div class="proc-track" id="procTrack">
+        <div class="step"><span class="no">01</span><h3>Discovery &amp; architecture</h3><p>Understand the domain and its constraints, model the data, draw the service boundaries, and choose a stack the team can still maintain in two years.</p></div>
+        <div class="step"><span class="no">02</span><h3>Contracts first</h3><p>Types and API contracts before screens. TypeScript end to end, REST or GraphQL defined up front, so frontend and backend can move in parallel.</p></div>
+        <div class="step"><span class="no">03</span><h3>Build</h3><p>React and Next.js interfaces, Node.js, NestJS and Python services, React Native where mobile is needed, and AI agents wired in as first-class features.</p></div>
+        <div class="step"><span class="no">04</span><h3>Harden</h3><p>Tests across core services (coverage went from 40% to 85%), evals on the AI features, plus auth, permissions and the edge cases nobody demos.</p></div>
+        <div class="step"><span class="no">05</span><h3>Ship</h3><p>Docker, GitHub Actions pipelines, AWS and Azure. Deploys went from 45 minutes to 8: deployment as a routine event, not a Friday night.</p></div>
+        <div class="step"><span class="no">06</span><h3>Operate</h3><p>Monitoring, performance work, cost control and production support. I stay on the product after launch, which is where most of the real learning is.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= PRINCIPLES (accordion) ================= -->
+  <section class="sec" id="principles" aria-labelledby="pr-h">
+    <div class="wrap pr-wrap">
+      <div class="head">
+        <span class="eyebrow mono rv">07 · What senior means here</span>
+        <h2 id="pr-h" data-split>Four things I bring <em>beyond writing the code.</em></h2>
+      </div>
+      <div class="acc rv">
+        <details class="acc-i" open><summary><span class="mono">01</span>Ownership of the whole path<i class="acc-x"><svg><use href="#i-plus"/></svg></i></summary><div class="acc-b"><p>Architecture, build, deploy, and the pager afterwards. I don’t hand a product over at the merge and call it delivered.</p></div></details>
+        <details class="acc-i"><summary><span class="mono">02</span>Leading without leaving the code<i class="acc-x"><svg><use href="#i-plus"/></svg></i></summary><div class="acc-b"><p>I lead a team of 6 and mentored 3 developers who were later promoted to senior, while still shipping features myself. Both, not one instead of the other.</p></div></details>
+        <details class="acc-i"><summary><span class="mono">03</span>Remote, any time zone<i class="acc-x"><svg><use href="#i-plus"/></svg></i></summary><div class="acc-b"><p>Written decisions, clear handovers and working with external partners. I like explaining complex systems simply, and I can start right away.</p></div></details>
+        <details class="acc-i"><summary><span class="mono">04</span>AI that survives production<i class="acc-x"><svg><use href="#i-plus"/></svg></i></summary><div class="acc-b"><p>AI agents with RAG, evals and MCP servers running in production, with model routing that cut LLM costs by 35–40%.</p></div></details>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= CONTACT (dark) ================= -->
+  <section class="sec dark contact" id="contact" aria-labelledby="ct-h">
+    <div class="dark-bg" aria-hidden="true"><div class="orb orb-d1" data-speed="0.3"></div><div class="orb orb-d3" data-speed="-0.2"></div></div>
+    <div class="wrap">
+      <span class="eyebrow mono rv">08 · Contact</span>
+      <h2 id="ct-h" class="ct-h" data-split>Let’s build <em>what’s next.</em></h2>
+      <div class="ct-grid">
+        <div class="ct-copy">
+          <p class="rv">Lead Full Stack &amp; AI Engineer, remote in any time zone, and I can start right away.</p>
+          <p class="rv">Most of my client work is under NDA, so I’m happy to walk through code on a screen share. Book a 30-minute call or send an email.</p>
+          <div class="ct-cta rv">
+            <a class="btn btn-p btn-lg mag" href="https://calendly.com/arshadhaseeb473/30min" target="_blank" rel="noopener"><svg><use href="#i-cal"/></svg><span>Book a 30-min call</span></a>
+            <a class="btn btn-o btn-lg mag" href="mailto:arshadhaseeb473@gmail.com" data-mail="arshadhaseeb473@gmail.com"><svg><use href="#i-mail"/></svg><span>Email me</span></a>
+          </div>
+        </div>
+        <ul class="socials rv">
+          <li><a href="https://calendly.com/arshadhaseeb473/30min" target="_blank" rel="noopener"><span class="s-ic"><svg><use href="#i-cal"/></svg></span><span class="s-t"><b>Book a call</b><small>Schedule a 30-minute call</small></span><svg class="s-go"><use href="#i-ext"/></svg></a></li>
+          <li><a href="mailto:arshadhaseeb473@gmail.com" data-mail="arshadhaseeb473@gmail.com"><span class="s-ic"><svg><use href="#i-mail"/></svg></span><span class="s-t"><b>Email</b><small>arshadhaseeb473@gmail.com</small></span><svg class="s-go"><use href="#i-ext"/></svg></a></li>
+          <li><a href="https://www.linkedin.com/in/haseeb-arshad-2b95b3457/" target="_blank" rel="noopener"><span class="s-ic"><svg><use href="#i-in"/></svg></span><span class="s-t"><b>LinkedIn</b><small>in/haseeb-arshad</small></span><svg class="s-go"><use href="#i-ext"/></svg></a></li>
+          <li><a href="https://github.com/haseebarshad804" target="_blank" rel="noopener"><span class="s-ic"><svg><use href="#i-gh"/></svg></span><span class="s-t"><b>GitHub</b><small>haseebarshad804</small></span><svg class="s-go"><use href="#i-ext"/></svg></a></li>
+          <li><a href="https://wa.me/923126085136" target="_blank" rel="noopener"><span class="s-ic"><svg><use href="#i-wa"/></svg></span><span class="s-t"><b>Phone · WhatsApp</b><small>+92 312 6085136</small></span><svg class="s-go"><use href="#i-ext"/></svg></a></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-in">
+    <div class="foot-big" aria-hidden="true">Haseeb Arshad</div>
+    <div class="foot-row mono">
+      <span>© <span id="yr">2026</span> Haseeb Arshad</span>
+      <span>Lead Full Stack &amp; AI Engineer · AI agents · RAG · Node.js · Python · React</span>
+      <span>Pakistan · Remote, any time zone</span>
+    </div>
+    <p class="foot-credit mono">Project background photos via <a href="https://unsplash.com/" target="_blank" rel="noopener">Unsplash</a>:
+      <a href="https://unsplash.com/@kaleidico" target="_blank" rel="noopener">@kaleidico</a>,
+      <a href="https://unsplash.com/@giamboscaro" target="_blank" rel="noopener">@giamboscaro</a>,
+      <a href="https://unsplash.com/@towfiqu999999" target="_blank" rel="noopener">@towfiqu999999</a>,
+      <a href="https://unsplash.com/@rohan_g" target="_blank" rel="noopener">@rohan_g</a>,
+      <a href="https://unsplash.com/@guilhermemendes" target="_blank" rel="noopener">@guilhermemendes</a>,
+      <a href="https://unsplash.com/@wocintechchat" target="_blank" rel="noopener">@wocintechchat</a>,
+      <a href="https://unsplash.com/@nappystudio" target="_blank" rel="noopener">@nappystudio</a></p>
+  </div>
+</footer>
+
+<button class="totop" id="totop" type="button" aria-label="Back to top">
+  <svg viewBox="0 0 44 44" class="totop-ring" aria-hidden="true"><circle cx="22" cy="22" r="20"/><circle class="totop-p" id="totopP" cx="22" cy="22" r="20"/></svg>
+  <svg class="totop-ar" aria-hidden="true"><use href="#i-arr"/></svg>
+</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<!-- case study dialog -->
+<dialog class="case" id="case" aria-labelledby="caseTitle">
+  <div class="case-in" id="caseIn"></div>
+</dialog>
+
+<script src="js/vendor/gsap.min.js" defer></script>
+<script src="js/vendor/ScrollTrigger.min.js" defer></script>
+<script src="js/vendor/lenis.min.js" defer></script>
+<script src="js/main.js?v=16" defer></script>
+</body>
+</html>

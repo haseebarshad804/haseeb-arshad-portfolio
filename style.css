@@ -734,8 +734,16 @@ h2 em{font-style:normal;color:var(--ink3)}
 .proc-head{margin-bottom:clamp(36px,5vw,56px)}
 .proc-head h2{max-width:14ch}
 .proc-track{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;max-width:var(--wrap);margin-inline:auto;padding-inline:var(--pad)}
-.step{position:relative;border-radius:var(--r-l);background:var(--surface);border:1px solid var(--line);padding:clamp(24px,3vw,34px);display:flex;flex-direction:column;gap:12px;min-height:260px;overflow:hidden;transition:border-color .4s,transform .6s var(--ease)}
+.step{--sp:clamp(24px,3vw,34px);position:relative;border-radius:var(--r-l);background:var(--surface);border:1px solid var(--line);padding:var(--sp);display:flex;flex-direction:column;gap:12px;min-height:260px;overflow:hidden;transition:border-color .4s,transform .6s var(--ease)}
 .step:hover{border-color:var(--green)}
+.step-img{position:relative;margin:calc(var(--sp) * -1) calc(var(--sp) * -1) 4px;height:150px;overflow:hidden;background:var(--line)}
+.step-img img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .9s var(--ease)}
+.step-img::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 45%,var(--surface))}
+.step:last-child .step-img::after{background:linear-gradient(180deg,transparent 45%,var(--ink))}
+.step:hover .step-img img{transform:scale(1.05)}
+.step .no{position:relative;margin-top:-34px}
+.rm .step-img img{transition:none}
+.rm .step:hover .step-img img{transform:none}
 .step .no{font-size:clamp(45px,4.8vw,67px);font-weight:800;letter-spacing:-.07em;line-height:.85;color:transparent;-webkit-text-stroke:1.5px var(--line2);transition:-webkit-text-stroke-color .4s,color .5s}
 .step:hover .no{-webkit-text-stroke-color:var(--green);color:var(--green-soft)}
 .step h3{font-size:20.5px;letter-spacing:-.03em;margin-top:auto}
@@ -744,10 +752,13 @@ h2 em{font-style:normal;color:var(--ink3)}
 .step:last-child p{color:color-mix(in srgb,var(--bg) 75%,transparent)}
 .step:last-child .no{-webkit-text-stroke-color:var(--green)}
 /* horizontal pin mode (set by JS on wide screens) */
-.hscroll .proc-pin{height:100vh;display:flex;flex-direction:column;justify-content:center;padding-block:80px 40px}
+.hscroll .proc-pin{height:100vh;display:flex;flex-direction:column;justify-content:center;padding-block:76px 28px}
 .hscroll.process{padding-block:0}
 .hscroll .proc-track{display:flex;gap:22px;max-width:none;width:max-content;padding-left:max(var(--pad),calc((100vw - var(--wrap)) / 2 + var(--pad)));padding-right:var(--pad)}
-.hscroll .step{width:clamp(320px,28vw,400px);min-height:340px;flex:none}
+.hscroll .step{width:clamp(320px,28vw,400px);min-height:0;flex:none}
+.hscroll .step-img{height:clamp(92px,14vh,140px)}
+.hscroll .proc-head{margin-bottom:clamp(22px,3.5vh,40px)}
+.hscroll .proc-head h2{max-width:22ch}
 
 /* ---------- PRINCIPLES ---------- */
 .pr-wrap{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(30px,5vw,80px);align-items:start}
